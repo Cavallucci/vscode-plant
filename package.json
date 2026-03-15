@@ -12,12 +12,23 @@
   "activationEvents": [],
   "main": "./dist/extension.js",
   "contributes": {
-    "commands": [
-      {
-        "command": "vscode-plant.helloWorld",
-        "title": "Hello World"
-      }
-    ]
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "plant-sidebar",
+          "title": "Plant",
+          "icon": "media/plant.svg"
+        }
+      ]
+    },
+    "views": {
+      "plant-sidebar": [
+        {
+          "id": "plantView",
+          "name": "My Plant 🌱"
+        }
+      ]
+    }
   },
   "scripts": {
     "vscode:prepublish": "yarn run package",
